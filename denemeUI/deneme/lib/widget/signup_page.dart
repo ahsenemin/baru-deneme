@@ -90,7 +90,7 @@ class _SignupPageState extends State<SignupPage> {
                             end: Alignment.bottomRight,
                           ).createShader(bounds),
                       child: Text(
-                        'Üye',
+                        'Kayıt',
                         style: GoogleFonts.alfaSlabOne(
                           color: Colors.white,
                           fontSize: 60,
